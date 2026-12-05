@@ -52,15 +52,15 @@ ul.navigation{
     color: #E5E7EB;
 }
 .hero .container{
-    padding: 64px 26px;
+    padding: 64px 24px;
     gap: 48px;
 }
 .hero-content{
     flex: 1;
 }
-.hero-image{
+.hero-img{
     flex: 1;
-    background-color: #AAAAAA;
+    background-color:#707e90;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -89,6 +89,7 @@ button{
 .info .container{
     flex-direction: column;
     align-items: center;
+    padding: 64px 24px;
 }
 
 
@@ -96,11 +97,13 @@ button{
     font-size: 36px;
     color: #1F2937;
     weight: 900;
+    margin-top: 0;
 }
 
-.items{
+.info-items{
     display: flex;
-    gap: 36px;
+    flex-wrap: wrap;
+    gap: 48px;
 }
 
 .item{
@@ -113,4 +116,9 @@ button{
     border-radius: 8px;
     border-style: solid;
     border-color: #3882F6;
+}
+
+.item-description{
+    text-align: center;
+    color: #707e90;
 }
