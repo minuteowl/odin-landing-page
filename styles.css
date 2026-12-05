@@ -19,7 +19,7 @@ a{
 }
 
 .container{
-    max-width: 800px;
+    max-width: 960px;
     margin: auto;
     display: flex;
 }
@@ -51,13 +51,25 @@ ul.navigation{
 .navigation a{
     color: #E5E7EB;
 }
-
-
+.hero .container{
+    padding: 64px 0;
+    gap: 48px;
+}
+.hero-content{
+    flex: 1;
+}
+.hero-image{
+    flex: 1;
+    background-color: #AAAAAA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 .hero-header{
     font-size: 48px;
     font-weight: 900;
     color: #F9FAF8;
-    margin-top: 0;
+    margin: 0;
 }
 
 .hero-subheader{
