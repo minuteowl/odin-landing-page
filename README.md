@@ -20,8 +20,8 @@ Landing Page project from The Odin Project
     - [x] Color: #1F2937
     - [x] Weight: 900
     ## Quote:
-    - Background color: #E5E7EB
-    - Font size: 36px
-    - Color: #1F2937
-    - Weight: 300
-    - Font style: italic
+    - [x] Background color: #E5E7EB
+    - [x] Font size: 36px
+    - [x] Color: #1F2937
+    - [x] Weight: 300
+    - [x] Font style: italic
