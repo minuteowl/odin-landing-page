@@ -144,3 +144,31 @@ button{
     margin-bottom: -24px;
 }
 
+
+
+.cta-box{
+
+    background-color: #3882F6;
+    border-radius: 8px;
+    flex: 1;
+    color: #F9FAF8;
+    padding: 64px 108px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.cta-text h1{
+    font-size: 24px;
+    margin: 0;
+}
+.cta-text p{
+    margin: 0;
+}
+
+.cta-box button{
+    border-style: solid;
+    border-color:#F9FAF8;
+    align-self: center;
+}
