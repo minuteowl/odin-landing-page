@@ -3,6 +3,8 @@
 body{
     font-family: Roboto, sans-serif;
     margin: 0;
+    display: flex;
+    flex-direction: column;
 }
 
 a{
@@ -14,10 +16,33 @@ a{
 .footer{
     background-color: #1F2937;
     color: #eee;
-
 }
 
-.navigation ul{
+.container{
+    max-width: 800px;
+    margin: auto;
+    display: flex;
+}
+
+
+.header .container{
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    font-color: #F9FAF8;
+}
+.navigation{
+    display: flex;
+    gap: 20px;
+}
+
+
+ul.navigation{
     list-style-type: none;      /* Removes bullet points*/
     margin: 0;
     padding: 0;
@@ -28,7 +53,3 @@ a{
     color: #aaa;
 }
 
-.logo{
-    font-size: 20px;
-    font-weight: bold;
-}
