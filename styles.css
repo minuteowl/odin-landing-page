@@ -52,8 +52,24 @@ ul.navigation{
     color: #E5E7EB;
 }
 
+
 .hero-header{
     font-size: 48px;
+    font-weight: 900;
     color: #F9FAF8;
     margin-top: 0;
+}
+
+.hero-subheader{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+button{
+    background-color: #3882F6;
+    color: #F9FAF8;
+    font-style: bold;
+    padding: 8px 24px;
+    border-radius: 8px;
+    border-style:none;
 }
