@@ -17,7 +17,10 @@ a{
     background-color: #1F2937;
     color: #eee;
 }
-
+.quote{
+    background-color: #E5E7EB;
+    color: #1F2937;
+}
 .container{
     max-width: 960px;
     margin: auto;
@@ -121,4 +124,24 @@ button{
 .item-description{
     text-align: center;
     color: #707e90;
+}
+
+.quote .container{
+    flex-direction: column;
+    align-items: center;
+    padding: 64px 24px;
+    max-width: 744px;
+}
+
+.quote-text{
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quote-credit{
+    font-size: 24px;
+    font-weight: 900;
+    align-self: flex-end;
+    margin-bottom: -24px;
 }
