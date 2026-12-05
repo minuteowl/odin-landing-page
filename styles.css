@@ -28,7 +28,7 @@ a{
 .header .container{
     justify-content: space-between;
     align-items: center;
-    padding: 16px 0;
+    padding: 16px 24px;
 }
 
 .logo{
@@ -52,7 +52,7 @@ ul.navigation{
     color: #E5E7EB;
 }
 .hero .container{
-    padding: 64px 0;
+    padding: 64px 26px;
     gap: 48px;
 }
 .hero-content{
@@ -86,3 +86,31 @@ button{
     border-style:none;
 }
 
+.info .container{
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.info-heading{
+    font-size: 36px;
+    color: #1F2937;
+    weight: 900;
+}
+
+.items{
+    display: flex;
+    gap: 36px;
+}
+
+.item{
+    width: 150px;
+}
+
+.item-img{
+    width: 150px;
+    height: 150px;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #3882F6;
+}

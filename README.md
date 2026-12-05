@@ -16,9 +16,9 @@ Landing Page project from The Odin Project
     - [x] Color: #E5E7EB
 - [x] Button and “Call to action” background color: #3882F6
     ## Information heading:
-    - Font size: 36px
-    - Color: #1F2937
-    - Weight: 900
+    - [x] Font size: 36px
+    - [x] Color: #1F2937
+    - [x] Weight: 900
     ## Quote:
     - Background color: #E5E7EB
     - Font size: 36px
