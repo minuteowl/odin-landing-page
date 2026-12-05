@@ -41,7 +41,6 @@ a{
     gap: 20px;
 }
 
-
 ul.navigation{
     list-style-type: none;      /* Removes bullet points*/
     margin: 0;
@@ -50,6 +49,11 @@ ul.navigation{
 }
 
 .navigation a{
-    color: #aaa;
+    color: #E5E7EB;
 }
 
+.hero-header{
+    font-size: 48px;
+    color: #F9FAF8;
+    margin-top: 0;
+}

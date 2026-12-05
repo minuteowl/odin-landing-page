@@ -5,8 +5,8 @@ Landing Page project from The Odin Project
 - Font: Roboto (you will need to download and install this font if you don’t already have it)
 - [x] Dark background color (header, hero section and footer): #1F2937
     ## Logo text:
-    - Font size: 24px
-    - Color: #F9FAF8
+    - [x] Font size: 24px
+    - [x] Color: #F9FAF8
     ## Hero section main text (“This website is awesome”):
     - Font size: 48px
     - Color: #F9FAF8
