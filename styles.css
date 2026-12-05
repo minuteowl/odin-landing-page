@@ -2,4 +2,33 @@
 
 body{
     font-family: Roboto, sans-serif;
+    margin: 0;
+}
+
+a{
+    text-decoration: none;      /* Removes underline */
+}
+
+.header,
+.hero,
+.footer{
+    background-color: #1F2937;
+    color: #eee;
+
+}
+
+.navigation ul{
+    list-style-type: none;      /* Removes bullet points*/
+    margin: 0;
+    padding: 0;
+
+}
+
+.navigation a{
+    color: #aaa;
+}
+
+.logo{
+    font-size: 20px;
+    font-weight: bold;
 }
