@@ -80,8 +80,9 @@ ul.navigation{
 button{
     background-color: #3882F6;
     color: #F9FAF8;
-    font-style: bold;
+    font-weight: 900;
     padding: 8px 24px;
     border-radius: 8px;
     border-style:none;
 }
+
